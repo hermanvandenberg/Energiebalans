@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-31T14:21:02",
+ "bijgewerkt": "2027-01-01T14:51:40",
  "frank": "ok: 8759 uur stroom, 366 dagen gas, 8759 uur eigen prijs",
  "solaredge": "fout: HTTP 400 bij /v#/sites/#/meters/lifetime-energy: {\"type\":\"https://se-api.stoplight.io/docs/monitoring\",\"title\":\"Bad request - Bad argument\",\"status\":400,\"detail\":\"resolution=QUARTER_HOUR support"
 }
